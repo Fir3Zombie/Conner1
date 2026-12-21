@@ -1,0 +1,132 @@
+[gd_scene format=3 uid="uid://dla7g0xlcqhxb"]
+
+[ext_resource type="Texture2D" uid="uid://2ttykphvxfyj" path="res://icon.svg" id="1_al5oy"]
+[ext_resource type="PackedScene" uid="uid://vyxde8jejkfe" path="res://scenes/character_body_2d.tscn" id="2_aq3wa"]
+[ext_resource type="Texture2D" uid="uid://dut1ca2vd0p3c" path="res://art/temp_maps-scenes-stuff/Neon_city_hover_platform.png" id="3_nww3i"]
+[ext_resource type="Texture2D" uid="uid://byro04xst06x" path="res://art/temp_maps-scenes-stuff/platform.png" id="4_1av67"]
+[ext_resource type="Texture2D" uid="uid://ckwejekoqfsrj" path="res://art/temp_maps-scenes-stuff/mini platform.png" id="5_57x3n"]
+[ext_resource type="PackedScene" uid="uid://gr5kll0acdl1" path="res://scenes/enemy1.tscn" id="6_aq3wa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(599, 115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(2536.0532, 195.65479)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57qmd"]
+size = Vector2(2650.5, 237)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d0u6y"]
+size = Vector2(1399, 117)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3gngh"]
+size = Vector2(1098, 119)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fcnqv"]
+size = Vector2(16385, 649)
+
+[node name="Area_1" type="Node2D" unique_id=375709561]
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=1821806483]
+position = Vector2(8148, 1334)
+scale = Vector2(128.03125, 20.78125)
+texture = ExtResource("1_al5oy")
+
+[node name="CharacterBody2D" parent="." unique_id=1808032836 instance=ExtResource("2_aq3wa")]
+position = Vector2(877, 996)
+scale = Vector2(0.40453976, 0.40453976)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1947052443]
+position = Vector2(1040, 606)
+zoom = Vector2(0.27, 0.253)
+limit_left = -47
+limit_top = -2
+limit_right = 16344
+limit_bottom = 2657
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1293681699]
+position = Vector2(0, 577)
+collision_layer = 3
+collision_mask = 3
+
+[node name="NeonCityHoverPlatform" type="Sprite2D" parent="StaticBody2D" unique_id=907358703]
+position = Vector2(882, 844)
+scale = Vector2(0.71944445, 0.71944445)
+texture = ExtResource("3_nww3i")
+
+[node name="NeonCityHoverPlatform2" type="Sprite2D" parent="StaticBody2D" unique_id=1248386527]
+position = Vector2(2031, 697.00006)
+scale = Vector2(0.71944445, 0.71944445)
+texture = ExtResource("3_nww3i")
+
+[node name="NeonCityHoverPlatform3" type="Sprite2D" parent="StaticBody2D" unique_id=1159127897]
+position = Vector2(3612, 867)
+scale = Vector2(0.71944445, 0.71944445)
+texture = ExtResource("3_nww3i")
+
+[node name="NeonCityHoverPlatform4" type="Sprite2D" parent="StaticBody2D" unique_id=257387956]
+position = Vector2(4780, 714.00006)
+scale = Vector2(0.71944445, 0.71944445)
+texture = ExtResource("3_nww3i")
+
+[node name="Platform" type="Sprite2D" parent="StaticBody2D" unique_id=1633617068]
+position = Vector2(6874.999, 839)
+rotation = -0.1984576
+scale = Vector2(1.706986, 0.4862409)
+texture = ExtResource("4_1av67")
+
+[node name="Platform2" type="Sprite2D" parent="StaticBody2D" unique_id=1148084599]
+position = Vector2(9739.001, 961)
+scale = Vector2(1.7708334, 0.5138889)
+texture = ExtResource("4_1av67")
+
+[node name="MiniPlatform" type="Sprite2D" parent="StaticBody2D" unique_id=1238078836]
+position = Vector2(12170.001, 846)
+scale = Vector2(2.1291666, 1)
+texture = ExtResource("5_57x3n")
+
+[node name="MiniPlatform2" type="Sprite2D" parent="StaticBody2D" unique_id=762890716]
+position = Vector2(14235, 654)
+scale = Vector2(1.6822916, 1)
+texture = ExtResource("5_57x3n")
+
+[node name="space_platform" type="CollisionShape2D" parent="StaticBody2D" unique_id=1759757545]
+position = Vector2(831.5, 783)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="space_platform2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1882578405]
+position = Vector2(1981, 635)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="space_platform3" type="CollisionShape2D" parent="StaticBody2D" unique_id=750207934]
+position = Vector2(3559, 807)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="space_platform4" type="CollisionShape2D" parent="StaticBody2D" unique_id=1459832897]
+position = Vector2(4726, 655)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="con_platform" type="CollisionShape2D" parent="StaticBody2D" unique_id=852074698]
+position = Vector2(6775.178, 837.9447)
+rotation = -0.20035611
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="con_platform2" type="CollisionShape2D" parent="StaticBody2D" unique_id=135665298]
+position = Vector2(9626.75, 958.5)
+shape = SubResource("RectangleShape2D_57qmd")
+
+[node name="grass_platform" type="CollisionShape2D" parent="StaticBody2D" unique_id=677129905]
+position = Vector2(12092.5, 881.5)
+shape = SubResource("RectangleShape2D_d0u6y")
+
+[node name="grass_platform2" type="CollisionShape2D" parent="StaticBody2D" unique_id=16649924]
+position = Vector2(14177, 674.5)
+shape = SubResource("RectangleShape2D_3gngh")
+
+[node name="floor" type="CollisionShape2D" parent="StaticBody2D" unique_id=280108050]
+position = Vector2(8182.5, 2210.5)
+shape = SubResource("RectangleShape2D_fcnqv")
+
+[node name="enemy1" parent="." unique_id=1114529402 instance=ExtResource("6_aq3wa")]
+position = Vector2(3118, 2049)
+scale = Vector2(0.61391646, 0.61391646)
